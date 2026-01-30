@@ -1,16 +1,94 @@
-# React + Vite
+# 🎬 Movie Search Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **Movie Search Application** built with **React.js** that allows users to search for movies and view details using the **OMDb API**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- 🔍 Search movies by title
+- 🎞️ Display movie poster, title, year, and type
+- ⚡ Fast API-based search
+- 📱 Responsive UI
+- ❌ Handles movie-not-found cases
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
+- React.js
+- JavaScript (ES6)
+- OMDb API
+- HTML5
+- CSS3
+- Git & GitHub
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+movie-search-app/
+│── public/
+│── src/
+│ ├── components/
+│ │ ├── MovieCard.js
+│ │ └── SearchBar.js
+│ ├── App.js
+│ ├── index.js
+│ └── App.css
+│── .env
+│── package.json
+│── README.md
+
+
+---
+
+## 🔧 Installation
+
+### Clone the repository
+```bash
+git clone https://github.com/your-username/movie-search-app.git
+Navigate to project folder
+cd movie-search-app
+Install dependencies
+npm install
+🔑 OMDb API Setup
+Get a free API key from https://www.omdbapi.com/
+
+Create a .env file in the root folder
+
+Add the following:
+
+REACT_APP_OMDB_API_KEY=your_api_key_here
+⚠️ Do not push the .env file to GitHub.
+
+▶️ Run the Application
+npm start
+Open in browser:
+
+http://localhost:3000
+🔍 Example Searches
+Batman
+
+Avengers
+
+Inception
+
+Interstellar
+
+🚀 Future Enhancements
+Favorites / Watchlist
+
+Movie trailers
+
+Pagination
+
+Dark mode
+
+📄 License
+This project is licensed under the MIT License.
+
+👤 Author
+SanjaiKumar
+GitHub: https://github.com/sankum136
+
+
+
+
